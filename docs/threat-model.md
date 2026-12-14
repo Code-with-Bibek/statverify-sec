@@ -1,0 +1,2 @@
+# Threat model
+Assets: credentials, scope boundary, evidence integrity. Threats: prompt injection, malicious redirects, cross-origin credential leak, cookie scope confusion, body replay divergence, resource exhaustion, false vuln claims. Controls: deterministic allowlist every hop, bytes-only body, header stripping cross-origin, cookiejar matching, timeouts/redirect cap, deterministic assertions, human approval for external targets. Residual: DNS rebinding/TOCTOU not solved, TLS pinning absent, no rate budget yet.

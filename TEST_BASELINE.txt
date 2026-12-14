@@ -1,0 +1,26 @@
+Python 3.12.3
+Command: python3 -m unittest discover -s tests -v
+test_A_cookiejar_has_no_prepare_for_request (test_statverify.GeminiPatchDefects.test_A_cookiejar_has_no_prepare_for_request) ... ok
+test_B_unknown_body_position_default_zero_is_unsafe (test_statverify.GeminiPatchDefects.test_B_unknown_body_position_default_zero_is_unsafe) ... ok
+test_C_blanket_get_conversion_wrong (test_statverify.GeminiPatchDefects.test_C_blanket_get_conversion_wrong) ... ok
+test_D_header_copy_leaks_cross_origin (test_statverify.GeminiPatchDefects.test_D_header_copy_leaks_cross_origin) ... ok
+test_E_no_scope_validation_in_patch_snippet (test_statverify.GeminiPatchDefects.test_E_no_scope_validation_in_patch_snippet) ... ok
+test_F_stream_cleanup_gap (test_statverify.GeminiPatchDefects.test_F_stream_cleanup_gap) ... ok
+test_303_drops_body_307_replays_exact (test_statverify.T.test_303_drops_body_307_replays_exact) ... ok
+test_cookie_roundtrip (test_statverify.T.test_cookie_roundtrip) ... ok
+test_engine_deterministic_no_vuln_claim (test_statverify.T.test_engine_deterministic_no_vuln_claim) ... ok
+test_host_duplicate_case_variants_rejected (test_statverify.T.test_host_duplicate_case_variants_rejected) ... ok
+test_host_malformed_rejected_before_connect (test_statverify.T.test_host_malformed_rejected_before_connect) ... ok
+test_host_matching_and_absent_send_one_authoritative (test_statverify.T.test_host_matching_and_absent_send_one_authoritative) ... ok
+test_host_mismatch_rejected_before_connect (test_statverify.T.test_host_mismatch_rejected_before_connect) ... ok
+test_host_regenerated_on_redirect_origin_change (test_statverify.T.test_host_regenerated_on_redirect_origin_change) ... ok
+test_malformed_url_authority_is_scope_error (test_statverify.T.test_malformed_url_authority_is_scope_error) ... ok
+test_redirect_out_of_scope_blocked (test_statverify.T.test_redirect_out_of_scope_blocked) ... ok
+test_redirect_semantics_table (test_statverify.T.test_redirect_semantics_table) ... ok
+test_scope_blocks_external_and_creds (test_statverify.T.test_scope_blocks_external_and_creds) ... ok
+test_stream_body_rejected_not_guessed (test_statverify.T.test_stream_body_rejected_not_guessed) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.588s
+
+OK
